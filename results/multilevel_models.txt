@@ -1,0 +1,193 @@
+Loading required package: Matrix
+
+========== co ==========
+
+VARIANCE SHARES (latent scale)
+               level  variance  share
+1    conversation_id 0.3118224 0.0803
+2 student_assignment 0.1212273 0.0312
+3         student_id 0.1605095 0.0413
+4    turn (residual) 3.2898681 0.8472
+
+FIXED EFFECTS (first turn, per doubling of position after turn 2)
+               Estimate Std. Error    z value     Pr(>|z|)        OR        lo
+(Intercept)  0.71740328 0.12176059  5.8919172 3.817405e-09 2.0491054 1.6140597
+first        0.82435321 0.06684208 12.3328474 6.027839e-35 2.2804054 2.0003911
+logpos      -0.13933419 0.01749300 -7.9651389 1.650383e-15 0.8699373 0.8406159
+coursea2    -0.45952898 0.13107328 -3.5058938 4.550768e-04 0.6315811 0.4884918
+coursea3     0.29956940 0.12553724  2.3862990 1.701891e-02 1.3492777 1.0549743
+coursea4    -0.18135340 0.12634366 -1.4353977 1.511738e-01 0.8341405 0.6511684
+coursea5     0.09856809 0.13024094  0.7568134 4.491617e-01 1.1035895 0.8549570
+coursea6    -0.33425497 0.12946970 -2.5817235 9.830830e-03 0.7158712 0.5554284
+coursea7    -0.02250427 0.12999082 -0.1731220 8.625555e-01 0.9777471 0.7578375
+semesters25  0.14587669 0.08993395  1.6220424 1.047943e-01 1.1570535 0.9700634
+                   hi
+(Intercept) 2.6014111
+first       2.5996159
+logpos      0.9002814
+coursea2    0.8165841
+coursea3    1.7256821
+coursea4    1.0685261
+coursea5    1.4245277
+coursea6    0.9226601
+coursea7    1.2614700
+semesters25 1.3800880
+
+ASSIGNMENT LIKELIHOOD-RATIO TEST
+Data: d
+Models:
+f1n: co ~ first + logpos + semester + (1 | student_id) + (1 | student_assignment) + (1 | conversation_id)
+f1: co ~ first + logpos + course + semester + (1 | student_id) + (1 | student_assignment) + (1 | conversation_id)
+    npar   AIC   BIC logLik -2*log(L)  Chisq Df Pr(>Chisq)    
+f1n    7 20722 20776 -10354     20708                         
+f1    13 20657 20757 -10315     20631 77.634  6    1.1e-14 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+CONVERGENCE
+[[1]]
+NULL
+
+[[2]]
+NULL
+
+[[3]]
+NULL
+
+
+========== co3 ==========
+
+VARIANCE SHARES (latent scale)
+               level  variance  share
+1    conversation_id 0.6067803 0.1300
+2 student_assignment 0.2638058 0.0565
+3         student_id 0.5079790 0.1088
+4    turn (residual) 3.2898681 0.7047
+
+FIXED EFFECTS (first turn, per doubling of position after turn 2)
+               Estimate Std. Error    z value     Pr(>|z|)        OR        lo
+(Intercept) -1.04105059 0.15296850 -6.8056536 1.005915e-11 0.3530835 0.2616183
+first        0.78079433 0.06162495 12.6701019 8.660188e-37 2.1832058 1.9348106
+logpos       0.03187736 0.01871344  1.7034473 8.848440e-02 1.0323909 0.9952105
+coursea2    -0.17580803 0.15431223 -1.1393007 2.545778e-01 0.8387790 0.6198610
+coursea3     0.62322096 0.14475780  4.3052670 1.667845e-05 1.8649252 1.4042392
+coursea4     0.04795683 0.14932701  0.3211531 7.480944e-01 1.0491254 0.7829205
+coursea5     0.51800898 0.15272427  3.3917921 6.943709e-04 1.6786820 1.2444198
+coursea6     0.12287069 0.15252341  0.8055858 4.204817e-01 1.1307382 0.8385549
+coursea7     0.51643642 0.15226211  3.3917593 6.944543e-04 1.6760443 1.2435904
+semesters25  0.37227494 0.13172288  2.8261981 4.710412e-03 1.4510319 1.1208621
+                   hi
+(Intercept) 0.4765263
+first       2.4634905
+logpos      1.0709603
+coursea2    1.1350128
+coursea3    2.4767476
+coursea4    1.4058439
+coursea5    2.2644877
+coursea6    1.5247288
+coursea7    2.2588823
+semesters25 1.8784590
+
+ASSIGNMENT LIKELIHOOD-RATIO TEST
+Data: d
+Models:
+f1n: co3 ~ first + logpos + semester + (1 | student_id) + (1 | student_assignment) + (1 | conversation_id)
+f1: co3 ~ first + logpos + course + semester + (1 | student_id) + (1 | student_assignment) + (1 | conversation_id)
+    npar   AIC   BIC logLik -2*log(L)  Chisq Df Pr(>Chisq)    
+f1n    7 20297 20351 -10141     20283                         
+f1    13 20237 20337 -10105     20211 71.917  6  1.652e-13 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+CONVERGENCE
+[[1]]
+NULL
+
+[[2]]
+NULL
+
+[[3]]
+NULL
+
+
+========== co1 ==========
+
+VARIANCE SHARES (latent scale)
+               level  variance  share
+1    conversation_id 0.7299952 0.1488
+2 student_assignment 0.1544022 0.0315
+3         student_id 0.7314949 0.1491
+4    turn (residual) 3.2898681 0.6706
+
+FIXED EFFECTS (first turn, per doubling of position after turn 2)
+               Estimate Std. Error     z value     Pr(>|z|)        OR        lo
+(Intercept) -0.85887772 0.16608811  -5.1712173 2.325740e-07 0.4236373 0.3059265
+first        0.06895054 0.07031605   0.9805803 3.267997e-01 1.0713832 0.9334490
+logpos      -0.27955233 0.02273096 -12.2983056 9.249410e-35 0.7561222 0.7231743
+coursea2    -0.42434086 0.16456254  -2.5785994 9.920177e-03 0.6542009 0.4738410
+coursea3    -0.34626636 0.15347970  -2.2561052 2.406404e-02 0.7073241 0.5235689
+coursea4    -0.40589638 0.15749771  -2.5771573 9.961660e-03 0.6663792 0.4893918
+coursea5    -0.64631035 0.16387983  -3.9438065 8.019838e-05 0.5239755 0.3800263
+coursea6    -0.70561732 0.16419978  -4.2973098 1.728835e-05 0.4938036 0.3579189
+coursea7    -0.79251403 0.16340290  -4.8500609 1.234236e-06 0.4527052 0.3286428
+semesters25 -0.24269898 0.15077349  -1.6096927 1.074650e-01 0.7845076 0.5837894
+                   hi
+(Intercept) 0.5866394
+first       1.2296997
+logpos      0.7905711
+coursea2    0.9032117
+coursea3    0.9555711
+coursea4    0.9073737
+coursea5    0.7224509
+coursea6    0.6812774
+coursea7    0.6236011
+semesters25 1.0542368
+
+ASSIGNMENT LIKELIHOOD-RATIO TEST
+Data: d
+Models:
+f1n: co1 ~ first + logpos + semester + (1 | student_id) + (1 | student_assignment) + (1 | conversation_id)
+f1: co1 ~ first + logpos + course + semester + (1 | student_id) + (1 | student_assignment) + (1 | conversation_id)
+    npar   AIC   BIC  logLik -2*log(L)  Chisq Df Pr(>Chisq)    
+f1n    7 14716 14770 -7351.0     14702                         
+f1    13 14696 14796 -7334.8     14670 32.439  6  1.344e-05 ***
+---
+Signif. codes:  0 ‘***’ 0.001 ‘**’ 0.01 ‘*’ 0.05 ‘.’ 0.1 ‘ ’ 1
+
+CONVERGENCE
+[[1]]
+NULL
+
+[[2]]
+NULL
+
+[[3]]
+NULL
+
+
+R version 4.5.3 (2026-03-11)
+Platform: aarch64-apple-darwin20
+Running under: macOS Tahoe 26.3.2
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US/en_US/en_US/C/en_US/en_US
+
+time zone: Asia/Shanghai
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+[1] lme4_2.0-1   Matrix_1.7-4
+
+loaded via a namespace (and not attached):
+ [1] lattice_0.22-9   splines_4.5.3    parallel_4.5.3   cli_3.6.6       
+ [5] Rdpack_2.6.6     nloptr_2.2.1     grid_4.5.3       reformulas_0.4.4
+ [9] compiler_4.5.3   boot_1.3-32      rbibutils_2.4.1  tools_4.5.3     
+[13] nlme_3.1-168     minqa_1.2.8      Rcpp_1.1.2       rlang_1.3.0     
+[17] MASS_7.3-65     

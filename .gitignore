@@ -1,0 +1,4 @@
+results/model_data.csv
+__pycache__/
+.DS_Store
+.Rhistory
